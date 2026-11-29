@@ -47,8 +47,10 @@ folder and on the book server.
   only talks to the network folder and the book server you set up, and to
   the free catalogs (Project Gutenberg, Standard Ebooks, textos.info,
   Ebooks libres et gratuits and unglue.it, and the sites unglue.it's books are
-  kept on) while Free books is open. Nothing is
-  asked of the free catalogs until Free books is opened.
+  kept on) while Free books is open, and the news feeds you follow (with
+  their stories' pictures and, with **A**, their pages). Nothing is
+  asked of the free catalogs until Free books is opened, nor of a suggested
+  feed until you follow it.
 - **Only http and https** for web requests (no `file:` or other schemes, even
   through a redirect), and an `https://` address can't be redirected to plain
   `http://`. FTP uses only `ftp://` and `ftps://`.
